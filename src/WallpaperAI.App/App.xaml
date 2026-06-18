@@ -1,0 +1,73 @@
+<Application
+    x:Class="WallpaperAI.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Microsoft.UI.Xaml.Controls">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <controls:XamlControlsResources />
+            </ResourceDictionary.MergedDictionaries>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="WallpaperAIPageBrush" Color="#FFEFF3F8" />
+                    <SolidColorBrush x:Key="WallpaperAIPanelBrush" Color="#CCFFFFFF" />
+                    <SolidColorBrush x:Key="WallpaperAIPreviewBrush" Color="#B8FFFFFF" />
+                    <SolidColorBrush x:Key="WallpaperAIControlBrush" Color="#D9FFFFFF" />
+                    <SolidColorBrush x:Key="WallpaperAIControlHoverBrush" Color="#F2FFFFFF" />
+                    <SolidColorBrush x:Key="WallpaperAIBorderBrush" Color="#73FFFFFF" />
+                    <SolidColorBrush x:Key="WallpaperAIAccentBrush" Color="#FF007AFF" />
+                    <SolidColorBrush x:Key="WallpaperAISecondaryTextBrush" Color="#FF5E6A76" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="WallpaperAIPageBrush" Color="#FF0E1118" />
+                    <SolidColorBrush x:Key="WallpaperAIPanelBrush" Color="#A61F2430" />
+                    <SolidColorBrush x:Key="WallpaperAIPreviewBrush" Color="#8C2C3442" />
+                    <SolidColorBrush x:Key="WallpaperAIControlBrush" Color="#66364050" />
+                    <SolidColorBrush x:Key="WallpaperAIControlHoverBrush" Color="#8C465166" />
+                    <SolidColorBrush x:Key="WallpaperAIBorderBrush" Color="#42FFFFFF" />
+                    <SolidColorBrush x:Key="WallpaperAIAccentBrush" Color="#FF0A84FF" />
+                    <SolidColorBrush x:Key="WallpaperAISecondaryTextBrush" Color="#FFAAB2BF" />
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+
+            <Style TargetType="Button">
+                <Setter Property="CornerRadius" Value="14" />
+                <Setter Property="Padding" Value="14,8" />
+                <Setter Property="MinHeight" Value="36" />
+                <Setter Property="Background" Value="{ThemeResource WallpaperAIControlBrush}" />
+                <Setter Property="BorderBrush" Value="{ThemeResource WallpaperAIBorderBrush}" />
+                <Setter Property="BorderThickness" Value="1" />
+            </Style>
+
+            <Style TargetType="ComboBox">
+                <Setter Property="CornerRadius" Value="14" />
+                <Setter Property="MinHeight" Value="36" />
+                <Setter Property="Background" Value="{ThemeResource WallpaperAIControlBrush}" />
+                <Setter Property="BorderBrush" Value="{ThemeResource WallpaperAIBorderBrush}" />
+                <Setter Property="BorderThickness" Value="1" />
+            </Style>
+
+            <Style TargetType="TextBox">
+                <Setter Property="CornerRadius" Value="14" />
+                <Setter Property="MinHeight" Value="36" />
+                <Setter Property="Background" Value="{ThemeResource WallpaperAIControlBrush}" />
+                <Setter Property="BorderBrush" Value="{ThemeResource WallpaperAIBorderBrush}" />
+                <Setter Property="BorderThickness" Value="1" />
+            </Style>
+
+            <Style TargetType="ListView">
+                <Setter Property="Background" Value="Transparent" />
+                <Setter Property="BorderThickness" Value="0" />
+            </Style>
+
+            <Style TargetType="ListViewItem">
+                <Setter Property="CornerRadius" Value="18" />
+                <Setter Property="Background" Value="Transparent" />
+                <Setter Property="BorderBrush" Value="Transparent" />
+                <Setter Property="BorderThickness" Value="1" />
+                <Setter Property="UseSystemFocusVisuals" Value="True" />
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

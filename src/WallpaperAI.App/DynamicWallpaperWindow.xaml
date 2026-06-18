@@ -1,0 +1,38 @@
+<Window
+    x:Class="WallpaperAI.DynamicWallpaperWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid x:Name="Root">
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop x:Name="StopA" Color="#172554" Offset="0" />
+                <GradientStop x:Name="StopB" Color="#0F766E" Offset="0.45" />
+                <GradientStop x:Name="StopC" Color="#F97316" Offset="1" />
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Canvas>
+            <Ellipse x:Name="OrbOne"
+                     Width="520"
+                     Height="520"
+                     Canvas.Left="80"
+                     Canvas.Top="70"
+                     Opacity="0.35"
+                     Fill="#38BDF8" />
+            <Ellipse x:Name="OrbTwo"
+                     Width="660"
+                     Height="660"
+                     Canvas.Left="780"
+                     Canvas.Top="260"
+                     Opacity="0.32"
+                     Fill="#FB7185" />
+            <Ellipse x:Name="OrbThree"
+                     Width="420"
+                     Height="420"
+                     Canvas.Left="480"
+                     Canvas.Top="560"
+                     Opacity="0.28"
+                     Fill="#A3E635" />
+        </Canvas>
+    </Grid>
+</Window>

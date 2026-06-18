@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.tmp
+data/
+logs/
+artifacts/
+src/WallpaperAI.App/ffmpeg/*.exe
